@@ -1,5 +1,5 @@
-#include <parser/ast.h>
-#include <parser/parser.cpp>
+#include <ast.h>
+#include <parser.cpp>
 #include <cstdlib>
 #include <cstring>
 
