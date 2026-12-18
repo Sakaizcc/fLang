@@ -12,10 +12,3 @@ AST* createnode(Nodetype type, const char* value, AST* left, AST* right) {
     node->right = right;
     return node;
 }
-
-int main(){
-    AST *a = createnode(Nodetype::IDENTIFIER,"a" ,NULL,NULL);
-    AST *b = createnode(Nodetype::IDENTIFIER, "20" , NULL ,NULL);
-    AST *bin = createnode(Nodetype::OP , "*" ,a ,b);
-
-}
